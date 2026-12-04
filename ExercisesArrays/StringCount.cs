@@ -45,16 +45,36 @@ namespace PoliInf.ExercisesArrays
         {
             string constructTextOne = "";
             string constructTextTwo = "";
-            int maxLength = textOne.Length;
-            int minLength = textTwo.Length;
+
             if (textOne.Length < textTwo.Length)
             {
-                maxLength = textTwo.Length;
-                minLength = textOne.Length;
+                for ( int i = textOne.Length; i < textTwo.Length; i++ )
+                {
+                    textOne += " ";
+                }
             }
-            for ( int i = 0; i < maxLength; i++)
+            else
             {
-                if( i < minLength){
+                for ( int i = textTwo.Length; i < textOne.Length; i++ )
+                {
+                    textTwo += " ";
+                } 
+            }
+            
+            for ( int i = 0; i < textOne.Length; i++)
+            {
+                if ( i % 2 == 0)    // parzyste
+                {
+                    constructTextOne += textOne[i];
+                    constructTextTwo += textTwo[i];
+                }
+                else    // nieparzyste
+                {
+                    constructTextOne += textTwo[i];
+                    constructTextTwo += textOne[i];
+                }
+
+                /*if( i < minLength){
                     if ( i % 2 == 0)    // parzyste
                     {
                         constructTextOne += textOne[i];
@@ -73,6 +93,41 @@ namespace PoliInf.ExercisesArrays
                         
                     }
                 }
+                if ( textOne.Length > i && textTwo.Length > i )
+                {
+                    if ( i % 2 == 0)    // parzyste
+                    {
+                        constructTextOne += textOne[i];
+                        constructTextTwo += textTwo[i];
+                    }
+                    else    // nieparzyste
+                    {
+                        constructTextOne += textTwo[i];
+                        constructTextTwo += textOne[i];
+                    }
+                }
+                if ( textOne.Length <= i)
+                {
+                    if ( i % 2 == 0)    // parzyste
+                    {
+                        constructTextTwo += textTwo[i];
+                    }
+                    else    // nieparzyste
+                    {
+                        constructTextOne += textTwo[i];
+                    }
+                }
+                if ( textTwo.Length <= i )
+                {
+                   if ( i % 2 == 0)    // parzyste
+                    {
+                        constructTextOne += textOne[i];
+                    }
+                    else    // nieparzyste
+                    {
+                        constructTextTwo += textOne[i];
+                    } 
+                }*/
             }
             newTextOne = constructTextOne;
             newTextTwo = constructTextTwo;
