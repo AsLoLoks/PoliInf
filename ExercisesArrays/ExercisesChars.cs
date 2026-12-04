@@ -70,6 +70,15 @@ namespace PoliInf.ExercisesArrays
             Console.WriteLine($"Zmieniony tekst 2 = {stringMethods.GetNewTextTwo()}");
         }
 
+        public static void GetTextRLE()
+        {
+            Console.WriteLine("Podaj pierwszy tekst do zamiany z drugim ");
+            string messageOne = Console.ReadLine();
+            StringMethods stringMethods = new StringMethods(messageOne);
+
+            Console.WriteLine($"Zmieniony tekst 1 = {stringMethods.GetTextRLE()}");
+        }
+
 
 
     }

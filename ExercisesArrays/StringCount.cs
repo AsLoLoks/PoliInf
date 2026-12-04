@@ -17,6 +17,7 @@ namespace PoliInf.ExercisesArrays
         int differensStart = -1;
         string newTextOne = "";
         string newTextTwo = "";
+        string textRLE = "";
 
 
 
@@ -32,13 +33,46 @@ namespace PoliInf.ExercisesArrays
             findMostSignificantBitValue(text);
             // d
             convertHexToDecNumber(text);
+
+            encodeTextRLE(text);
         }
+
 
         public StringMethods(string textOne, string textTwo)
         {
             //powinnien miec tez poprzednie funkcje bo nie znamy wynikow wewnetrznych zmiennych czy cos bo mamy gety
             findStartOfADifferencStart(textOne, textTwo);
             changeTextsContent(textOne, textTwo);
+        }
+
+        void encodeTextRLE(string text)
+        {
+            string encodedString = "";
+            char currentCharacter = text[0];
+            int count = 0;
+
+            for(int i = 0; i < text.Length; i++)
+            {
+                if(text[i] == currentCharacter)
+                {
+                    count++;
+                }
+                else
+                {
+                    encodedString += currentCharacter + count.ToString();
+                    currentCharacter = text[i];
+                    count = 1;
+                    // if()   !!!!!! nie leci z ostatnim znakiem jak jest pojedynczy
+                }
+            }
+
+            textRLE = encodedString;
+            return;
+        }
+
+        public string GetTextRLE()
+        {
+            return textRLE;
         }
 
         void changeTextsContent(string textOne, string textTwo)

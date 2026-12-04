@@ -7,7 +7,7 @@ using PoliInf.ExercisesArrays;
 //ExercisesChars.GetMostImportantBitValue();
 // ExercisesChars.GetHexToDecNumber();
 //ExercisesChars.GetDifferensStart();
-ExercisesChars.GetChangeTextsContent();
+ExercisesChars.GetTextRLE();
 // ExerciseSetOne.Main();
 // ExerciseSetTwo.Main();
 // ExerciseSetThree.Main();
