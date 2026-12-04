@@ -47,6 +47,30 @@ namespace PoliInf.ExercisesArrays
             Console.WriteLine($"Twoja liczba w systemie dziesietnym to: = {stringMethods.GetHexToDecNumber()}");
         }
 
+        public static void GetDifferensStart()
+        {
+            Console.WriteLine("Podaj pierwszy tekst do porownania z drugim i znalezienia 1 miejsca rorznicy jesli zwrucony jest długosc krotszsego tekstu jest on w pelni zawarty w wienkszym");
+            string messageOne = Console.ReadLine();
+            Console.WriteLine("Podaj drugi tekst");
+            string messageTwo = Console.ReadLine();
+            StringMethods stringMethods = new StringMethods(messageOne, messageTwo);
+
+            Console.WriteLine($"Poczontek rurznicy miedzy tekstami : = {stringMethods.GetDifferensStart()}");
+        }
+
+        public static void GetChangeTextsContent()
+        {
+            Console.WriteLine("Podaj pierwszy tekst do zamiany z drugim ");
+            string messageOne = Console.ReadLine();
+            Console.WriteLine("Podaj drugi tekst");
+            string messageTwo = Console.ReadLine();
+            StringMethods stringMethods = new StringMethods(messageOne, messageTwo);
+
+            Console.WriteLine($"Zmieniony tekst 1 = {stringMethods.GetNewTextOne()}");
+            Console.WriteLine($"Zmieniony tekst 2 = {stringMethods.GetNewTextTwo()}");
+        }
+
+
 
     }
 }

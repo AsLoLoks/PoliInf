@@ -1,4 +1,5 @@
 using System.ComponentModel.Design;
+using System.Data;
 using System.Diagnostics.Contracts;
 
 namespace PoliInf.ExercisesArrays
@@ -13,6 +14,9 @@ namespace PoliInf.ExercisesArrays
         string censoredCapitalLetters = "";
         int mostSignificantBitValue = -1;
         int decNumber;
+        int differensStart = -1;
+        string newTextOne = "";
+        string newTextTwo = "";
 
 
 
@@ -28,6 +32,85 @@ namespace PoliInf.ExercisesArrays
             findMostSignificantBitValue(text);
             // d
             convertHexToDecNumber(text);
+        }
+
+        public StringMethods(string textOne, string textTwo)
+        {
+            //powinnien miec tez poprzednie funkcje bo nie znamy wynikow wewnetrznych zmiennych czy cos bo mamy gety
+            findStartOfADifferencStart(textOne, textTwo);
+            changeTextsContent(textOne, textTwo);
+        }
+
+        void changeTextsContent(string textOne, string textTwo)
+        {
+            string constructTextOne = "";
+            string constructTextTwo = "";
+            int maxLength = textOne.Length;
+            int minLength = textTwo.Length;
+            if (textOne.Length < textTwo.Length)
+            {
+                maxLength = textTwo.Length;
+                minLength = textOne.Length;
+            }
+            for ( int i = 0; i < maxLength; i++)
+            {
+                if( i < minLength){
+                    if ( i % 2 == 0)    // parzyste
+                    {
+                        constructTextOne += textOne[i];
+                        constructTextTwo += textTwo[i];
+                    }
+                    else    // nieparzyste
+                    {
+                        constructTextOne += textTwo[i];
+                        constructTextTwo += textOne[i];
+                    }
+                }
+                else
+                {
+                    if ()
+                    {
+                        
+                    }
+                }
+            }
+            newTextOne = constructTextOne;
+            newTextTwo = constructTextTwo;
+            return;
+        }
+
+        void findStartOfADifferencStart(string textOne, string textTwo)
+        {
+            int minLength = textOne.Length;
+            if (textOne.Length > textTwo.Length)
+            {
+                minLength = textTwo.Length;
+            }
+
+            for(int i = 0; i < minLength; i++)
+            {
+                if(textOne[i] != textTwo[i])
+                {
+                    differensStart = i+1;
+                    return;
+                }
+            }
+            differensStart = minLength; // som w calosci
+            return;
+
+        }
+        
+        public string GetNewTextOne()
+        {
+            return newTextOne;
+        } 
+        public string GetNewTextTwo()
+        {
+            return newTextTwo;
+        }
+        public int GetDifferensStart()
+        {
+            return differensStart;
         }
         
         public string GetCensoredCapitalText()
