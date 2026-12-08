@@ -45,6 +45,53 @@ namespace PoliInf.ExercisesArrays
             changeTextsContent(textOne, textTwo);
         }
 
+        public string GetTextRLE()
+        {
+            return textRLE;
+        }
+
+        public string GetNewTextOne()
+        {
+            return newTextOne;
+        } 
+        public string GetNewTextTwo()
+        {
+            return newTextTwo;
+        }
+        public int GetDifferensStart()
+        {
+            return differensStart;
+        }
+        
+        public string GetCensoredCapitalText()
+        {
+            return censoredCapitalLetters;
+        }
+        
+        public int GetMostImportantBitValue()
+        {
+            return mostSignificantBitValue;
+        }
+
+        public int GetHexToDecNumber()
+        {
+            return decNumber;
+        }
+
+        public int GetCounterLetters()
+        {
+            return countCapitalLetters + countSmallLetters;
+        }
+
+        public int GetCounterDigits()
+        {
+            return countDigits;
+        }
+
+        public int GetCounterWhiteSpaces()
+        {
+            return countWhiteSpaces;
+        }
         void encodeTextRLE(string text)
         {
             string encodedString = "";
@@ -62,18 +109,19 @@ namespace PoliInf.ExercisesArrays
                     encodedString += currentCharacter + count.ToString();
                     currentCharacter = text[i];
                     count = 1;
-                    // if()   !!!!!! nie leci z ostatnim znakiem jak jest pojedynczy
+                       // !!!!!! nie leci z ostatnim znakiem jak jest pojedynczy
                 }
+                if(count == 1 && i == text.Length -1)
+                {
+                    encodedString += currentCharacter + count.ToString();
+                }
+                
             }
 
             textRLE = encodedString;
             return;
         }
 
-        public string GetTextRLE()
-        {
-            return textRLE;
-        }
 
         void changeTextsContent(string textOne, string textTwo)
         {
@@ -108,60 +156,6 @@ namespace PoliInf.ExercisesArrays
                     constructTextTwo += textOne[i];
                 }
 
-                /*if( i < minLength){
-                    if ( i % 2 == 0)    // parzyste
-                    {
-                        constructTextOne += textOne[i];
-                        constructTextTwo += textTwo[i];
-                    }
-                    else    // nieparzyste
-                    {
-                        constructTextOne += textTwo[i];
-                        constructTextTwo += textOne[i];
-                    }
-                }
-                else
-                {
-                    if ()
-                    {
-                        
-                    }
-                }
-                if ( textOne.Length > i && textTwo.Length > i )
-                {
-                    if ( i % 2 == 0)    // parzyste
-                    {
-                        constructTextOne += textOne[i];
-                        constructTextTwo += textTwo[i];
-                    }
-                    else    // nieparzyste
-                    {
-                        constructTextOne += textTwo[i];
-                        constructTextTwo += textOne[i];
-                    }
-                }
-                if ( textOne.Length <= i)
-                {
-                    if ( i % 2 == 0)    // parzyste
-                    {
-                        constructTextTwo += textTwo[i];
-                    }
-                    else    // nieparzyste
-                    {
-                        constructTextOne += textTwo[i];
-                    }
-                }
-                if ( textTwo.Length <= i )
-                {
-                   if ( i % 2 == 0)    // parzyste
-                    {
-                        constructTextOne += textOne[i];
-                    }
-                    else    // nieparzyste
-                    {
-                        constructTextTwo += textOne[i];
-                    } 
-                }*/
             }
             newTextOne = constructTextOne;
             newTextTwo = constructTextTwo;
@@ -189,34 +183,7 @@ namespace PoliInf.ExercisesArrays
 
         }
         
-        public string GetNewTextOne()
-        {
-            return newTextOne;
-        } 
-        public string GetNewTextTwo()
-        {
-            return newTextTwo;
-        }
-        public int GetDifferensStart()
-        {
-            return differensStart;
-        }
         
-        public string GetCensoredCapitalText()
-        {
-            return censoredCapitalLetters;
-        }
-
-        
-        public int GetMostImportantBitValue()
-        {
-            return mostSignificantBitValue;
-        }
-
-        public int GetHexToDecNumber()
-        {
-            return decNumber;
-        }
 
         // d) Wczytaj 4-cyfrową liczbę szesnastkową (np. 1A3F) i wyznacz jej odpowiednik dziesiętny (tu:6719).
         //     – Wskazówka: zamień każdą cyfrę na wartość 0–15 instrukcją if (osobno cyfry '0'–'9' i litery 'A'–'F'), a wynik licz schematem Hornera: wynik = wynik * 16 + wartosc.
@@ -300,14 +267,11 @@ namespace PoliInf.ExercisesArrays
                 characterCount[i] = 0;
             }
         }
-
         //  countCapitalLetters = 0;
         //     for(int i = 65; i < 91; i++)  //A-Z
         //     {
         //         countCapitalLetters += characterCount[i];
-        //     }
-
-       
+        //     }       
 
         void countAll(string text)
         {
@@ -338,19 +302,6 @@ namespace PoliInf.ExercisesArrays
             countWhiteSpaces = characterCount[9] + characterCount[10] + characterCount[32]; // tab /n space
 
         }
-        public int GetCounterLetters()
-        {
-            return countCapitalLetters + countSmallLetters;
-        }
-
-        public int GetCounterDigits()
-        {
-            return countDigits;
-        }
-
-        public int GetCounterWhiteSpaces()
-        {
-            return countWhiteSpaces;
-        }
+        
     }
 }

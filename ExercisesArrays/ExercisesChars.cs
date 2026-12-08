@@ -4,6 +4,7 @@ namespace PoliInf.ExercisesArrays
 {
     public class ExercisesChars
     {
+        
                 // Zadania – znaki
         // a) Wczytaj linijkę tekstu i policz, ile wprowadzono liter, cyfr i odstępów.
         //     – Wskazówka: foreach po znakach linii oraz char.IsLetter, char.IsDigit, char.IsWhiteSpace.
@@ -12,9 +13,9 @@ namespace PoliInf.ExercisesArrays
             string message = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(message);
 
-            Console.WriteLine($"Ilosc liter = {stringMethods.GetCounterLetters()}");
-            Console.WriteLine($"Ilosc cyfr = {stringMethods.GetCounterDigits()}");
-            Console.WriteLine($"Ilosc znakow bialych = {stringMethods.GetCounterWhiteSpaces()}");
+            Console.WriteLine($"Ilosc liter: {stringMethods.GetCounterLetters()}");
+            Console.WriteLine($"Ilosc cyfr: {stringMethods.GetCounterDigits()}");
+            Console.WriteLine($"Ilosc znakow bialych: {stringMethods.GetCounterWhiteSpaces()}");
         }
 
         // b) Wczytaj linijkę tekstu i wypisz wprowadzone znaki, zamieniając każdą wielką literę na znak '*'.
@@ -24,7 +25,7 @@ namespace PoliInf.ExercisesArrays
             string message = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(message);
 
-            Console.WriteLine($"Tak wygląda wynik cenzury = {stringMethods.GetCensoredCapitalText()}");
+            Console.WriteLine($"Tak wygląda wynik cenzury: {stringMethods.GetCensoredCapitalText()}");
         }
         // c) Wczytaj 8-bitową liczbę binarną (np. 00101100) i wypisz wagę najbardziej znaczącej jedynki (tu: 32).
         //     – Wskazówka: pierwsza jedynka od lewej na pozycji i ma wagę 2^(7 − i). Sprawdź, czy wczytano dokładnie 8 znaków 0 lub 1.
@@ -33,7 +34,7 @@ namespace PoliInf.ExercisesArrays
             string message = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(message);
 
-            Console.WriteLine($"Najbardziej znaczacy bit ma wartosc = {stringMethods.GetMostImportantBitValue()}");
+            Console.WriteLine($"Najbardziej znaczacy bit ma wartosc: {stringMethods.GetMostImportantBitValue()}");
         }
         // d) Wczytaj 4-cyfrową liczbę szesnastkową (np. 1A3F) i wyznacz jej odpowiednik dziesiętny (tu:6719).
         //     – Wskazówka: zamień każdą cyfrę na wartość 0–15 instrukcją if (osobno cyfry '0'–'9' i litery 'A'–'F'), a wynik licz schematem Hornera: wynik = wynik * 16 + wartosc.
@@ -44,7 +45,7 @@ namespace PoliInf.ExercisesArrays
             string message = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(message);
 
-            Console.WriteLine($"Twoja liczba w systemie dziesietnym to: = {stringMethods.GetHexToDecNumber()}");
+            Console.WriteLine($"Twoja liczba w systemie dziesietnym to: {stringMethods.GetHexToDecNumber()}");
         }
 
         public static void GetDifferensStart()
@@ -55,7 +56,7 @@ namespace PoliInf.ExercisesArrays
             string messageTwo = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(messageOne, messageTwo);
 
-            Console.WriteLine($"Poczontek rurznicy miedzy tekstami : = {stringMethods.GetDifferensStart()}");
+            Console.WriteLine($"Poczontek rurznicy miedzy tekstami: {stringMethods.GetDifferensStart()}");
         }
 
         public static void GetChangeTextsContent()
@@ -66,17 +67,17 @@ namespace PoliInf.ExercisesArrays
             string messageTwo = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(messageOne, messageTwo);
 
-            Console.WriteLine($"Zmieniony tekst 1 = {stringMethods.GetNewTextOne()}");
-            Console.WriteLine($"Zmieniony tekst 2 = {stringMethods.GetNewTextTwo()}");
+            Console.WriteLine($"Zmieniony tekst 1: {stringMethods.GetNewTextOne()}");
+            Console.WriteLine($"Zmieniony tekst 2:{stringMethods.GetNewTextTwo()}");
         }
 
         public static void GetTextRLE()
         {
-            Console.WriteLine("Podaj pierwszy tekst do zamiany z drugim ");
+            Console.WriteLine("Podaj tekst do zakodowania w RLE");
             string messageOne = Console.ReadLine();
             StringMethods stringMethods = new StringMethods(messageOne);
 
-            Console.WriteLine($"Zmieniony tekst 1 = {stringMethods.GetTextRLE()}");
+            Console.WriteLine($"RLE: {stringMethods.GetTextRLE()}");
         }
 
 

@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "PAr6u3SC44Q=",
+  "dgSpecHash": "A3xfV1Hbifk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Oliwia\\Desktop\\c#\\polinf\\PoliInf.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Dom\\BinaryBananas\\C#\\nowe\\PoliInf\\PoliInf.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\Dom\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
   "logs": []
 }
