@@ -6,6 +6,9 @@ namespace PoliInf.ExercisesArrays
 {
     public class StringMethods
     {
+
+        // walsnosci kalsy czyli jej zmienne bedom inne dla karzdego obiktu
+        // jesli damy static to wlasnosc bedzie wspulna dla klasy
         int[] characterCount = new int[127];
         int countSmallLetters = 0;
         int countCapitalLetters = 0;
@@ -20,9 +23,10 @@ namespace PoliInf.ExercisesArrays
         string textRLE = "";
 
 
-
+        //konstruktor wywolywany przy tworzeniu obiektu
         public StringMethods(string text)
         {
+            // wszystko to wywola sie przy stowrzeniu obiektu
             // a
             fillCountTableWithZeros();
             countAll(text);
@@ -37,14 +41,14 @@ namespace PoliInf.ExercisesArrays
             encodeTextRLE(text);
         }
 
-
+        //kolejny konstruktor dzieki przeciorzeniu czyli rurzne argumenty funkcji
         public StringMethods(string textOne, string textTwo)
         {
             //powinnien miec tez poprzednie funkcje bo nie znamy wynikow wewnetrznych zmiennych czy cos bo mamy gety
             findStartOfADifferencStart(textOne, textTwo);
             changeTextsContent(textOne, textTwo);
         }
-
+        // getty nie musimy wiedziec co robi klasa poprostu oczekujemy tej wartosci
         public string GetTextRLE()
         {
             return textRLE;

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PoliInf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49f4a69df24386dd8cd34456b9c47cda4fe22a91")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4072596653cc35e23d24e19097919301f021f710")]
 [assembly: System.Reflection.AssemblyProductAttribute("PoliInf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PoliInf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

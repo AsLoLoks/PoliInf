@@ -11,8 +11,9 @@ namespace PoliInf.ExercisesArrays
         public static void GetTextCounts(){
             Console.WriteLine("Podaj text do policzenia liter cyfr i spacji");
             string message = Console.ReadLine();
-            StringMethods stringMethods = new StringMethods(message);
-
+            //clasa       obiek    musi byc new    konstruktor argument
+            StringMethods stringMethods = new StringMethods(message); //
+            // urzywanie getow w ramach prostej hermetyzacji
             Console.WriteLine($"Ilosc liter: {stringMethods.GetCounterLetters()}");
             Console.WriteLine($"Ilosc cyfr: {stringMethods.GetCounterDigits()}");
             Console.WriteLine($"Ilosc znakow bialych: {stringMethods.GetCounterWhiteSpaces()}");

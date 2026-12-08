@@ -9,14 +9,14 @@ using PoliInf.ExercisesArrays;
 //ExercisesChars.GetMostImportantBitValue();
 //ExercisesChars.GetHexToDecNumber();
 //ExercisesChars.GetDifferensStart();
-ExercisesChars.GetTextRLE();
+// ExercisesChars.GetTextRLE();
 
 
-//ArrayExercises.OneDimensionalArrayTenElements();                  // zad 1
-//ArrayExercises.TwoDimensionalArrayDiagonalNumbers();              // zad 2
-//ArrayExercises.TwoDimensionalArrayFirstTwoCollums();              // zad 3
-//ArrayExercises.OneDimensionalArrayOneHundredElements();           // zad 4
-//ArrayExercises.TwoDimensionalArrayTwoMatricesTenByTen();          // zad 5
-//ArrayExercises.TwoDimensionalArrayAndOneDimensionalArray();       // zad 6
-//ArrayExercises.UserSearchNumberInArrays();                        // zad 7
+// ArrayExercises.DispleyArray();                  // zad 1
+// ArrayExercises.SumDiagonalMatrixNum();              // zad 2
+// ArrayExercises.CountMatrixFirstTwoCollumns();              // zad 3
+// ArrayExercises.SumOddAndEvenArray();           // zad 4
+// ArrayExercises.SumMatrixes();          // zad 5
+// ArrayExercises.FindMinAndMaxForArrayAndMatrix();       // zad 6
+// ArrayExercises.UserSearchNumberInArrayAndMatrix();                        // zad 7
 // ArrayExercises.JaggedArray();
