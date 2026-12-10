@@ -21,6 +21,7 @@ namespace PoliInf.ExercisesArrays
         string newTextOne = "";
         string newTextTwo = "";
         string textRLE = "";
+        string numCountsFormated = "";
 
 
         //konstruktor wywolywany przy tworzeniu obiektu
@@ -39,6 +40,8 @@ namespace PoliInf.ExercisesArrays
             convertHexToDecNumber(text);
 
             encodeTextRLE(text);
+            
+            makeFormatNumCount();
         }
 
         //kolejny konstruktor dzieki przeciorzeniu czyli rurzne argumenty funkcji
@@ -49,6 +52,11 @@ namespace PoliInf.ExercisesArrays
             changeTextsContent(textOne, textTwo);
         }
         // getty nie musimy wiedziec co robi klasa poprostu oczekujemy tej wartosci
+        public string GetAllNumCountsFormated()
+        {
+            return numCountsFormated;
+        }
+
         public string GetTextRLE()
         {
             return textRLE;
@@ -96,6 +104,14 @@ namespace PoliInf.ExercisesArrays
         {
             return countWhiteSpaces;
         }
+        void makeFormatNumCount()
+        {
+            for(int i = 0; i < 26; i++)
+            {
+                numCountsFormated += $"{(char)(i+97)}: {characterCount[i+65] + characterCount[i+97]}\n";                
+            }
+        }
+   
         void encodeTextRLE(string text)
         {
             string encodedString = "";

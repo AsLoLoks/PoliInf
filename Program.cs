@@ -10,6 +10,8 @@ using PoliInf.ExercisesArrays;
 //ExercisesChars.GetHexToDecNumber();
 //ExercisesChars.GetDifferensStart();
 // ExercisesChars.GetTextRLE();
+ExercisesChars.GetAllCharecterCounts();
+
 
 
 // ArrayExercises.DispleyArray();                  // zad 1

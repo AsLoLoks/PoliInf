@@ -81,6 +81,15 @@ namespace PoliInf.ExercisesArrays
             Console.WriteLine($"RLE: {stringMethods.GetTextRLE()}");
         }
 
+        public static void GetAllCharecterCounts()
+        {
+            Console.WriteLine("Podaj tekst do policzenia znakow");
+            string messageOne = Console.ReadLine();
+            StringMethods stringMethods = new StringMethods(messageOne);
+
+            Console.WriteLine($"{stringMethods.GetAllNumCountsFormated()}");
+        }
+
 
 
     }
